@@ -12,6 +12,10 @@ interface Props {
 export const metadata: Metadata = {
     title: 'ForceLabs » Wartungsarbeiten «',
     description: 'ForceLabs - grants you the force',
+    robots: {
+        index: false,
+        follow: false,
+    },
 }
 
 export const viewport: Viewport = {width: "device-width", initialScale: 1.0}
